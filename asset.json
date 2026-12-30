@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "sticky-tape",
+  "title": "Sticky tape",
+  "description": "Clear tape and masking tape for Blender and Cycles.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/sticky-tape",
+  "tags": [
+    "masking",
+    "modern",
+    "office",
+    "stationery",
+    "tape"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  }
+}
